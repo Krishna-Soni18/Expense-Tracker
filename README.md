@@ -1,4 +1,3 @@
-
 # 💰 Expense Tracker
 
 A beginner-friendly Python desktop application built using Tkinter to manage daily expenses with a simple graphical interface.
@@ -24,9 +23,8 @@ Expense Tracker helps users record, manage, and track their daily expenses. It p
 - Automatically save data using JSON
 - Load saved expenses when the application starts
 - Backup and Restore expenses
-- Export monthly expense report as PDF
-- Date-wise sorted expense list
-
+- Export monthly expense reports as PDF
+- Date-wise sorted records in PDF reports
 
 ## 🛠️ Technologies Used
 
@@ -34,6 +32,7 @@ Expense Tracker helps users record, manage, and track their daily expenses. It p
 - Tkinter
 - JSON
 - tkcalendar
+- ReportLab
 
 ## ⚙️ Installation
 
