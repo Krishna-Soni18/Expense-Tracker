@@ -6,7 +6,7 @@ A beginner-friendly Python desktop application built using Tkinter to manage dai
 
 Expense Tracker helps users record, manage, and track their daily expenses. It provides monthly expense tracking, category-wise organisation, and automatic data storage.
 
-![Expense Tracker Screenshot](Screenshot.png.png)
+![Expense Tracker Screenshot](Screenshot.png)
 
 ## 🏗️ Project Architecture
 
@@ -61,7 +61,7 @@ pip install -r requirements.txt
 4. Run the application:
 
 ```bash
-python Expence_tracker1.py
+python Expence_tracker.py
 ```
 
 ## 📂 Project Structure
