@@ -8,6 +8,10 @@ Expense Tracker helps users record, manage, and track their daily expenses. It p
 
 ![Expense Tracker Screenshot](Screenshot.png.png)
 
+## 🏗️ Project Architecture
+
+![Project Diagram](diagram.png)
+
 ## ✨ Features
 
 - Add daily expenses
